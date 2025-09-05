@@ -1,0 +1,5 @@
+Modelo,Train RMSE,Test RMSE,Overfitting Ratio,Overfitting
+RF Baseline,"$133,326","$163,558",1.227,🚨
+RF Optimizado,"$148,338","$168,611",1.137,✅
+XGB Baseline,"$128,926","$160,646",1.246,🚨
+XGB Optimizado,"$128,161","$158,901",1.240,🚨

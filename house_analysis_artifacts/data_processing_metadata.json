@@ -1,0 +1,43 @@
+{
+  "original_shape": [
+    21613,
+    25
+  ],
+  "cleaned_shape": [
+    21179,
+    21
+  ],
+  "outliers_removed": 434,
+  "dropped_columns": [
+    "id",
+    "lat",
+    "long",
+    "zipcode"
+  ],
+  "feature_columns": [
+    "bedrooms",
+    "bathrooms",
+    "sqft_living",
+    "sqft_lot",
+    "floors",
+    "waterfront",
+    "view",
+    "condition",
+    "grade",
+    "sqft_above",
+    "sqft_basement",
+    "age",
+    "renovated",
+    "year",
+    "month",
+    "sqft_living15",
+    "sqft_lot15"
+  ],
+  "train_size": 17004,
+  "test_size": 4175,
+  "split_date": "2015-03-10 00:00:00",
+  "price_quantiles": {
+    "p01": 153500.36,
+    "p99": 1964400.0000000051
+  }
+}

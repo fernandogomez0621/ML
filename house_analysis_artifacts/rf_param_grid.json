@@ -1,0 +1,25 @@
+{
+  "n_estimators": [
+    50,
+    100,
+    150,
+    200,
+    250
+  ],
+  "max_depth": [
+    8,
+    10,
+    12
+  ],
+  "min_samples_split": [
+    50,
+    100
+  ],
+  "min_samples_leaf": [
+    25,
+    50
+  ],
+  "max_features": [
+    "sqrt"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "execution_time": "0:10:47.646698",
+  "start_time": "2025-09-04 23:42:52.896681",
+  "end_time": "2025-09-04 23:53:40.543379",
+  "best_model": {
+    "name": "XGBoost Optimizado",
+    "test_rmse": 158900.8255194225,
+    "best_params": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.05,
+      "max_depth": 5,
+      "n_estimators": 200,
+      "reg_alpha": 0.1,
+      "reg_lambda": 1.0,
+      "subsample": 0.8
+    },
+    "model_type": "xgboost"
+  },
+  "performance_comparison": {
+    "rf_baseline_rmse": 163558.32997214558,
+    "rf_optimized_rmse": 168611.0534407019,
+    "xgb_baseline_rmse": 160645.82914551758,
+    "xgb_optimized_rmse": 158900.8255194225
+  },
+  "feature_contributions": {
+    "rf_positive_pct": 100.0,
+    "rf_negative_pct": 0.0,
+    "xgb_positive_pct": 100.0,
+    "xgb_negative_pct": 0.0
+  },
+  "improvements": {
+    "rf_overfitting_reduction": 7.343565165552643,
+    "xgb_overfitting_reduction": 0.49537470183629834
+  },
+  "total_fits": 600,
+  "prophet_metrics": {
+    "mape": 14.692544195434612,
+    "rmse": 122712.51445285305,
+    "train_size": 297,
+    "test_size": 75,
+    "split_date": "2015-03-04 00:00:00"
+  }
+}

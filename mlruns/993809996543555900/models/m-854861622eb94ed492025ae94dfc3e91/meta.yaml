@@ -1,0 +1,10 @@
+artifact_location: file:///home/agomezroj/Documents/ETL/mlruns/993809996543555900/models/m-854861622eb94ed492025ae94dfc3e91/artifacts
+creation_timestamp: 1757037516201
+experiment_id: '993809996543555900'
+last_updated_timestamp: 1757037523659
+model_id: m-854861622eb94ed492025ae94dfc3e91
+model_type: null
+name: model
+source_run_id: bdd9fee5648c4ec7bc1d5a74b95948c0
+status: 2
+status_message: null

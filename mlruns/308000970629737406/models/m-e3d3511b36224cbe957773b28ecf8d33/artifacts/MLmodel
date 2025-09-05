@@ -1,0 +1,42 @@
+artifact_path: file:///home/agomezroj/Documents/ETL/mlruns/308000970629737406/models/m-e3d3511b36224cbe957773b28ecf8d33/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.13
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+is_signature_from_type_hint: false
+mlflow_version: 3.3.2
+model_id: m-e3d3511b36224cbe957773b28ecf8d33
+model_size_bytes: 11081555
+model_uuid: m-e3d3511b36224cbe957773b28ecf8d33
+prompts: null
+run_id: 36b66c59827d4da3a851669bd4d821ab
+signature:
+  inputs: '[{"type": "long", "name": "bedrooms", "required": true}, {"type": "double",
+    "name": "bathrooms", "required": true}, {"type": "long", "name": "sqft_living",
+    "required": true}, {"type": "long", "name": "sqft_lot", "required": true}, {"type":
+    "double", "name": "floors", "required": true}, {"type": "long", "name": "waterfront",
+    "required": true}, {"type": "long", "name": "view", "required": true}, {"type":
+    "long", "name": "condition", "required": true}, {"type": "long", "name": "grade",
+    "required": true}, {"type": "long", "name": "sqft_above", "required": true}, {"type":
+    "long", "name": "sqft_basement", "required": true}, {"type": "long", "name": "age",
+    "required": true}, {"type": "long", "name": "renovated", "required": true}, {"type":
+    "double", "name": "price_per_sqft", "required": true}, {"type": "long", "name":
+    "total_sqft", "required": true}, {"type": "integer", "name": "year", "required":
+    true}, {"type": "integer", "name": "month", "required": true}, {"type": "double",
+    "name": "lat", "required": true}, {"type": "double", "name": "long", "required":
+    true}, {"type": "long", "name": "sqft_living15", "required": true}, {"type": "long",
+    "name": "sqft_lot15", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-09-05 00:04:33.098371'

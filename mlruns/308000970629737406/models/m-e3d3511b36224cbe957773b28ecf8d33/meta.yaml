@@ -1,0 +1,10 @@
+artifact_location: file:///home/agomezroj/Documents/ETL/mlruns/308000970629737406/models/m-e3d3511b36224cbe957773b28ecf8d33/artifacts
+creation_timestamp: 1757030673057
+experiment_id: '308000970629737406'
+last_updated_timestamp: 1757030685127
+model_id: m-e3d3511b36224cbe957773b28ecf8d33
+model_type: null
+name: random_forest_model
+source_run_id: 36b66c59827d4da3a851669bd4d821ab
+status: 2
+status_message: null

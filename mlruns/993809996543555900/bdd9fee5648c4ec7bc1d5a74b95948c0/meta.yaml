@@ -1,0 +1,14 @@
+artifact_uri: file:///home/agomezroj/Documents/ETL/mlruns/993809996543555900/bdd9fee5648c4ec7bc1d5a74b95948c0/artifacts
+end_time: 1757037523715
+entry_point_name: ''
+experiment_id: '993809996543555900'
+lifecycle_stage: active
+run_id: bdd9fee5648c4ec7bc1d5a74b95948c0
+run_name: RandomForest_GridSearch
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757037516170
+status: 3
+tags: []
+user_id: agomezroj

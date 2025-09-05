@@ -1,0 +1,81 @@
+{
+  "positive_features_count": 17,
+  "negative_features_count": 0,
+  "positive_percentage": 100.0,
+  "negative_percentage": 0.0,
+  "positive_importance_total": 1.1667576040475593,
+  "negative_importance_total": 0.0,
+  "positive_importance_percentage": 100.0,
+  "negative_importance_percentage": 0.0,
+  "positive_features": [
+    {
+      "feature": "grade",
+      "importance": 0.42044291562219865
+    },
+    {
+      "feature": "age",
+      "importance": 0.2534935691739699
+    },
+    {
+      "feature": "sqft_living15",
+      "importance": 0.16386072549463182
+    },
+    {
+      "feature": "sqft_living",
+      "importance": 0.1521750574300302
+    },
+    {
+      "feature": "sqft_lot15",
+      "importance": 0.041379807548513114
+    },
+    {
+      "feature": "sqft_above",
+      "importance": 0.02215279496965361
+    },
+    {
+      "feature": "sqft_lot",
+      "importance": 0.02046666801311704
+    },
+    {
+      "feature": "bathrooms",
+      "importance": 0.019824415971878905
+    },
+    {
+      "feature": "condition",
+      "importance": 0.019099923352638215
+    },
+    {
+      "feature": "view",
+      "importance": 0.014802481424363134
+    },
+    {
+      "feature": "sqft_basement",
+      "importance": 0.009013761063918291
+    },
+    {
+      "feature": "bedrooms",
+      "importance": 0.008232690323875714
+    },
+    {
+      "feature": "waterfront",
+      "importance": 0.007677158446601873
+    },
+    {
+      "feature": "floors",
+      "importance": 0.0058891388619034864
+    },
+    {
+      "feature": "renovated",
+      "importance": 0.004426538088718635
+    },
+    {
+      "feature": "month",
+      "importance": 0.003190768608795269
+    },
+    {
+      "feature": "year",
+      "importance": 0.0006291896527513719
+    }
+  ],
+  "negative_features": []
+}

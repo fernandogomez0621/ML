@@ -1,0 +1,14 @@
+artifact_uri: file:///home/agomezroj/Documents/ETL/mlruns/642382138858666909/c082e01aa6e146c2887637be1c5ecbaf/artifacts
+end_time: 1757033563767
+entry_point_name: ''
+experiment_id: '642382138858666909'
+lifecycle_stage: active
+run_id: c082e01aa6e146c2887637be1c5ecbaf
+run_name: RandomForest_Simple
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757033557373
+status: 3
+tags: []
+user_id: agomezroj

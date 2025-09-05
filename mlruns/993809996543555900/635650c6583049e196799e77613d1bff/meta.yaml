@@ -1,0 +1,14 @@
+artifact_uri: file:///home/agomezroj/Documents/ETL/mlruns/993809996543555900/635650c6583049e196799e77613d1bff/artifacts
+end_time: 1757037566601
+entry_point_name: ''
+experiment_id: '993809996543555900'
+lifecycle_stage: active
+run_id: 635650c6583049e196799e77613d1bff
+run_name: XGBoost_GridSearch
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757037561793
+status: 3
+tags: []
+user_id: agomezroj

@@ -1,0 +1,44 @@
+artifact_path: file:///home/agomezroj/Documents/ETL/mlruns/993809996543555900/models/m-cc5637db86c0490fb0d0c57f5c375d08/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.13
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+is_signature_from_type_hint: false
+mlflow_version: 3.3.2
+model_id: m-cc5637db86c0490fb0d0c57f5c375d08
+model_size_bytes: 7525256
+model_uuid: m-cc5637db86c0490fb0d0c57f5c375d08
+prompts: null
+run_id: c4fd9ba55ce24a9a902655ca67afceda
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "bedrooms", "required": true}, {"type": "double",
+    "name": "bathrooms", "required": true}, {"type": "long", "name": "sqft_living",
+    "required": true}, {"type": "long", "name": "sqft_lot", "required": true}, {"type":
+    "double", "name": "floors", "required": true}, {"type": "long", "name": "waterfront",
+    "required": true}, {"type": "long", "name": "view", "required": true}, {"type":
+    "long", "name": "condition", "required": true}, {"type": "long", "name": "grade",
+    "required": true}, {"type": "long", "name": "sqft_above", "required": true}, {"type":
+    "long", "name": "sqft_basement", "required": true}, {"type": "long", "name": "age",
+    "required": true}, {"type": "long", "name": "renovated", "required": true}, {"type":
+    "integer", "name": "year", "required": true}, {"type": "integer", "name": "month",
+    "required": true}, {"type": "long", "name": "sqft_living15", "required": true},
+    {"type": "long", "name": "sqft_lot15", "required": true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-09-05 02:14:11.149026'

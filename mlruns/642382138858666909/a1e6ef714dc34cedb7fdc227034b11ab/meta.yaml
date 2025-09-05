@@ -1,0 +1,14 @@
+artifact_uri: file:///home/agomezroj/Documents/ETL/mlruns/642382138858666909/a1e6ef714dc34cedb7fdc227034b11ab/artifacts
+end_time: 1757033565266
+entry_point_name: ''
+experiment_id: '642382138858666909'
+lifecycle_stage: active
+run_id: a1e6ef714dc34cedb7fdc227034b11ab
+run_name: XGBoost_Simple
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757033563773
+status: 3
+tags: []
+user_id: agomezroj

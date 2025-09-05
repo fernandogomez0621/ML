@@ -1,0 +1,14 @@
+artifact_uri: file:///home/agomezroj/Documents/ETL/mlruns/595925223078675528/dbfd1f4fb3f44e1481228f24e861a50f/artifacts
+end_time: 1757031714703
+entry_point_name: ''
+experiment_id: '595925223078675528'
+lifecycle_stage: active
+run_id: dbfd1f4fb3f44e1481228f24e861a50f
+run_name: XGB_Enhanced_AntiOverfitting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757031714691
+status: 4
+tags: []
+user_id: agomezroj
